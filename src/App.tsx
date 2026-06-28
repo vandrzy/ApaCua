@@ -1,9 +1,12 @@
+import ContextProvider from "./contexts/ContextProvider";
 import MainPage from "./pages/MainPage";
 
 const App = () => {
   return (
-    <div>
-      <MainPage />
+    <div className="bg-[#FFF7ED]">
+      <ContextProvider>
+        <MainPage />
+      </ContextProvider>
     </div>
   );
 };

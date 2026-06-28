@@ -1,12 +1,12 @@
 import SearchBar from "../components/SearchBar";
-import ContextProvider from "../contexts/ContextProvider";
+import { useSearchCity } from "../hooks/useSearchCity";
 
 const MainPage = () => {
+  const { SearchCity } = useSearchCity();
+
   return (
     <div>
-      <ContextProvider>
-        <SearchBar />
-      </ContextProvider>
+      <SearchBar />
     </div>
   );
 };
