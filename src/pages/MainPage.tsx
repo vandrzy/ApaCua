@@ -1,9 +1,12 @@
 import SearchBar from "../components/SearchBar";
+import ContextProvider from "../contexts/ContextProvider";
 
 const MainPage = () => {
   return (
     <div>
-      <SearchBar />
+      <ContextProvider>
+        <SearchBar />
+      </ContextProvider>
     </div>
   );
 };
